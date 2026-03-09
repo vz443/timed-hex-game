@@ -1,0 +1,2 @@
+# Timed hex game
+Timed game with different conversions, i just want to practice with time constraints, i dont know why. i was going to use crossterm and stop procrastinatign to try write clean tui but i will do that another time 
